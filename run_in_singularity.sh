@@ -6,7 +6,7 @@
 set -e
 
 CONTAINER_PATH="/home/gvernier/containers/singularity/jcsda-gnu-openmpi-dev.sif"
-STARTUP_SCRIPT="~/containers/start-singularity.sh"
+STARTUP_SCRIPT="/home/gvernier/containers/start-singularity.sh"
 PROJECT_DIR="$(pwd)"
 
 echo "PyTorch C++ Inference - Singularity Container Launcher"
@@ -56,9 +56,9 @@ echo "Working directory: $(pwd)"
 echo ""
 
 # Source the startup script
-if [ -f "~/containers/start-singularity.sh" ]; then
+if [ -f "/home/gvernier/containers/start-singularity.sh" ]; then
     echo "Sourcing startup script..."
-    source ~/containers/start-singularity.sh
+    source /home/gvernier/containers/start-singularity.sh
 fi
 
 # Run the singularity workflow test
